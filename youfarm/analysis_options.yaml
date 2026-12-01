@@ -1,0 +1,7 @@
+# Regras de análise padrão do Flutter (pacote flutter_lints, já no pubspec.yaml).
+# Ao rodar `flutter analyze`, priorize os itens "error" e "warning"; os "info"
+# costumam ser sugestões de estilo.
+analyzer:
+  exclude:
+    - build/**
+include: package:flutter_lints/flutter.yaml
